@@ -33,3 +33,4 @@ Snap Programming
 
 Git practical successfully completed.
 I have undersroodthe whole assignment successfully
+I have understood it successfully
