@@ -31,3 +31,4 @@ Snap Programming
 - Lab_Task_5
 - Lab_Task_6
 
+Git practical successfully completed.
