@@ -32,5 +32,7 @@ Snap Programming
 - Lab_Task_6
 
 Git practical successfully completed.
-I have undersroodthe whole assignment successfully
+
+I have understood the whole assignment successfully.
+
 I have understood it successfully
